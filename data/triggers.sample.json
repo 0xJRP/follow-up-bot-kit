@@ -1,0 +1,34 @@
+{
+  "triggers": [
+    {
+      "contact_id": "c-1001",
+      "type": "job_done",
+      "occurred_at": "2026-05-28",
+      "context": "Bathroom remodel wrapped up 3 weeks ago. Good repeat customer. A check-in plus a gentle ask for a review and any future work would be natural."
+    },
+    {
+      "contact_id": "c-1002",
+      "type": "quote_sent",
+      "occurred_at": "2026-06-12",
+      "context": "Sent the re-roof quote 7 days ago and have not heard back. Polite nudge: is there anything to clarify, any questions on scope or timing."
+    },
+    {
+      "contact_id": "c-1003",
+      "type": "no_show",
+      "occurred_at": "2026-06-09",
+      "context": "Missed the HVAC tune-up, no call. First time, so keep it warm and easy: no scolding, just an easy path to rebook."
+    },
+    {
+      "contact_id": "c-1005",
+      "type": "quiet",
+      "occurred_at": "2026-04-15",
+      "context": "Deck rebuild estimate visit was 2 months ago with no decision. Light touch: still happy to help if the timing is better now, no pressure."
+    },
+    {
+      "contact_id": "c-1004",
+      "type": "job_done",
+      "occurred_at": "2026-03-02",
+      "context": "This contact has unsubscribed. The kit must SKIP them. Included on purpose to prove the unsubscribe guard works."
+    }
+  ]
+}

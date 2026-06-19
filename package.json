@@ -1,0 +1,35 @@
+{
+  "name": "follow-up-bot-kit",
+  "version": "1.0.0",
+  "description": "A trigger fires (job done, no-show, quote sent, X days quiet) and Claude drafts a warm, contextual follow-up from YOUR own contact history, then queues it for your approval. Approve to send; decline or edit to revise. Low-risk types can auto-send behind a documented switch that ships OFF. Every touch is logged, unsubscribe and quiet hours are respected, and money is never moved. Built for trades, salons, clinics, agencies, and anyone who loses revenue to follow-ups that never get sent.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rabbithole Consulting",
+  "homepage": "https://rabbithole.consulting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xJRP/follow-up-bot-kit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "follow-up-bot": "src/cli.js"
+  },
+  "scripts": {
+    "setup": "node src/setup.js",
+    "dryrun": "node src/cli.js dryrun",
+    "draft": "node src/cli.js draft",
+    "queue": "node src/cli.js queue",
+    "approve": "node src/cli.js approve",
+    "mcp": "node src/mcp-server.js",
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "nodemailer": "^9.0.1",
+    "zod": "^4.0.0"
+  }
+}

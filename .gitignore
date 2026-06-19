@@ -1,0 +1,30 @@
+# Secrets, never commit these
+.env
+.env.*
+!.env.example
+*.token
+*.tokens
+*-token.json
+token.json
+credentials.json
+
+# Dependencies
+node_modules/
+
+# Generated follow-up drafts the bot renders
+out/*.html
+out/*.txt
+!out/.gitkeep
+
+# The approval queue and the touch log are YOUR data (runtime state)
+queue/*.json
+!queue/.gitkeep
+data/contacts.json
+data/touch-log.jsonl
+
+# OS / editor cruft
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/
+.idea/
